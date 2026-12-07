@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PlayHub — Play • Challenge • Connect</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">▶</span> PlayHub</a>
+  <nav><a href="#games">Games</a><a href="#rewards">Points</a><a href="#leaderboard">Leaderboard</a></nav>
+  <div class="points-pill">★ <span id="headerPoints">0</span> points</div>
+</header>
+<main>
+  <section class="hero">
+    <div>
+      <p class="eyebrow">A LITTLE PLAY GOES A LONG WAY</p>
+      <h1>Play for fun.<br><span>Challenge yourself.</span></h1>
+      <p class="hero-copy">Quick games, daily challenges and friendly competition — all in one place.</p>
+      <a class="button primary" href="#games">Explore games</a>
+    </div>
+    <div class="hero-card">
+      <div class="orbit">★</div><p class="eyebrow">TODAY'S CHALLENGE</p>
+      <h2>Play 2 games</h2><p>Try two games today and collect your play points.</p>
+      <div class="progress"><span id="challengeProgress"></span></div>
+      <small id="challengeText">0 of 2 games played today</small>
+    </div>
+  </section>
+
+  <section id="games" class="section">
+    <div class="section-heading"><div><p class="eyebrow">PICK YOUR PLAY</p><h2>Popular games</h2></div><span class="muted">Free to play</span></div>
+    <div class="game-grid">
+      <article class="game-card"><div class="game-icon purple">🧠</div><h3>Memory Match</h3><p>Find matching pairs and train your memory.</p><button class="button dark" onclick="startMemory()">Play now</button></article>
+      <article class="game-card"><div class="game-icon orange">❌</div><h3>Tic Tac Toe</h3><p>A friendly two-player game on one device.</p><button class="button dark" onclick="startTic()">Play now</button></article>
+      <article class="game-card"><div class="game-icon green">🔢</div><h3>Number Guess</h3><p>Can you guess the secret number?</p><button class="button dark" onclick="startGuess()">Play now</button></article>
+    </div>
+  </section>
+
+  <section id="playArea" class="play-area hidden">
+    <div class="section-heading"><div><p class="eyebrow">GAME IN PROGRESS</p><h2 id="gameTitle">Game</h2></div><button class="button light" onclick="closeGame()">Close game ✕</button></div>
+    <div id="gameContent" class="game-content"></div>
+  </section>
+
+  <section id="rewards" class="section split-section">
+    <div><p class="eyebrow">PLAY & PROGRESS</p><h2>Points, badges<br>and daily goals.</h2><p class="muted">Earn non-cash points for completing games. Points are for fun and do not have cash value or redemption.</p></div>
+    <div class="reward-panel"><div class="reward-star">★</div><div><p class="eyebrow">YOUR PLAY POINTS</p><strong id="bigPoints">0</strong><p class="muted">Keep playing to build your score.</p></div></div>
+  </section>
+
+  <section id="leaderboard" class="section">
+    <div class="section-heading"><div><p class="eyebrow">FRIENDLY COMPETITION</p><h2>Local leaderboard</h2></div></div>
+    <div class="leaderboard"><div class="leader-row"><span>1</span><strong>You</strong><span class="muted">Your device</span><b id="leaderPoints">0 pts</b></div></div>
+    <p class="small-note">This starter version stores points only in this browser. A shared online leaderboard needs a secure backend and user accounts.</p>
+  </section>
+</main>
+<footer><strong>PlayHub</strong><span>Made for fun. Play fairly. Take breaks.</span></footer>
+<script src="app.js"></script>
+</body>
+</html>
